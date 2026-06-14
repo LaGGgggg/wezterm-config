@@ -4,6 +4,8 @@ local config = wezterm.config_builder()
 
 
 config.font_size = 10
+config.font = wezterm.font 'Fira Code'
+config.harfbuzz_features = {'ss03', 'ss05'}
 
 config.default_prog = { 'pwsh.exe' }
 
