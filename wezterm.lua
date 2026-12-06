@@ -2,11 +2,14 @@ local wezterm = require('wezterm')
 
 local config = wezterm.config_builder()
 
-
-config.font = wezterm.font 'Fira Code'
 config.harfbuzz_features = {'ss03', 'ss05'}
 
 config.font_size = 9
+
+config.font = wezterm.font_with_fallback {
+  'Fira Code',
+  'Symbols Nerd Font Mono',
+}
 
 config.default_prog = { 'pwsh.exe' }
 
